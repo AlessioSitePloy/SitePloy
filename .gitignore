@@ -1,7 +1,7 @@
+# Configurazione con le chiavi segrete (si crea da server/config.example.php)
+server/config.php
+
+.env
+.env*
 node_modules/
 .vercel/
-.env
-.env*.local
-
-.vercel
-.env*
