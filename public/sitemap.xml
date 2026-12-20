@@ -1,19 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Durante la fase di lancio contiene solo la pagina di lancio.
+     Al lancio sostituisci con: /, /AboutMe, /servizi, /Contact -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://siteploy.com/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://siteploy.com/AboutMe</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://siteploy.com/servizi</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://siteploy.com/Contact</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://siteploy.com/launch</loc>
+    <lastmod>2026-10-21</lastmod>
   </url>
 </urlset>

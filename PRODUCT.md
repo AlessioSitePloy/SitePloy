@@ -27,7 +27,7 @@ Due elementi insieme distinguono SitePloy:
 
 Il percorso pubblico è: scoperta del sito, lettura dei servizi, richiesta di preventivo. Il metodo di lavoro dichiarato ha quattro fasi: analisi, proposta, sviluppo, messa online e supporto. I prezzi non sono pubblicati: ogni progetto riceve una proposta con tempi e costi chiari.
 
-Il sito è lanciato: tutte le pagine sono visibili. La vecchia pagina "in arrivo" (`/launch`) rimanda alla home.
+Finché il sito non è lanciato, i visitatori vengono reindirizzati a una pagina "in arrivo" con conto alla rovescia.
 
 ## Capabilities and Constraints
 
