@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-09T21:45:23.409Z",
+  "title": "Design System: SitePloy",
+  "extensions": {
+    "colorMeta": {
+      "arancio-brace": {
+        "role": "primary",
+        "displayName": "Arancio Brace",
+        "canonical": "#f97316",
+        "tonalRamp": [
+          "#7c2d12",
+          "#9a3412",
+          "#c2410c",
+          "#ea580c",
+          "#f97316",
+          "#fb923c",
+          "#fdba74",
+          "#fed7aa"
+        ]
+      },
+      "brace-profonda": {
+        "role": "primary",
+        "displayName": "Brace Profonda",
+        "canonical": "#ea580c",
+        "tonalRamp": [
+          "#7c2d12",
+          "#9a3412",
+          "#c2410c",
+          "#ea580c",
+          "#f97316",
+          "#fb923c",
+          "#fdba74",
+          "#fed7aa"
+        ]
+      },
+      "brace-chiara": {
+        "role": "primary",
+        "displayName": "Brace Chiara",
+        "canonical": "#fb923c",
+        "tonalRamp": [
+          "#7c2d12",
+          "#9a3412",
+          "#c2410c",
+          "#ea580c",
+          "#f97316",
+          "#fb923c",
+          "#fdba74",
+          "#fed7aa"
+        ]
+      },
+      "nero-carbone": {
+        "role": "neutral",
+        "displayName": "Nero Carbone",
+        "canonical": "#0c0a09",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#e7e5e4"
+        ]
+      },
+      "carbone-velato": {
+        "role": "neutral",
+        "displayName": "Carbone Velato",
+        "canonical": "#110f0e",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#e7e5e4"
+        ]
+      },
+      "pietra-scura": {
+        "role": "neutral",
+        "displayName": "Pietra Scura",
+        "canonical": "#1c1917",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#e7e5e4"
+        ]
+      },
+      "pietra-media": {
+        "role": "neutral",
+        "displayName": "Pietra Media",
+        "canonical": "#262321",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#e7e5e4"
+        ]
+      },
+      "bianco-calce": {
+        "role": "neutral",
+        "displayName": "Bianco Calce",
+        "canonical": "#fafaf9",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#fafaf9"
+        ]
+      },
+      "grigio-cenere": {
+        "role": "neutral",
+        "displayName": "Grigio Cenere",
+        "canonical": "#a8a29e",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#e7e5e4"
+        ]
+      },
+      "grigio-fumo": {
+        "role": "neutral",
+        "displayName": "Grigio Fumo",
+        "canonical": "#8a837d",
+        "tonalRamp": [
+          "#0c0a09",
+          "#1c1917",
+          "#292524",
+          "#44403c",
+          "#57534e",
+          "#78716c",
+          "#a8a29e",
+          "#e7e5e4"
+        ]
+      },
+      "verde-completato": {
+        "role": "status",
+        "displayName": "Verde Completato",
+        "canonical": "#22c55e",
+        "tonalRamp": [
+          "#14532d",
+          "#166534",
+          "#15803d",
+          "#16a34a",
+          "#22c55e",
+          "#4ade80",
+          "#86efac",
+          "#bbf7d0"
+        ]
+      },
+      "rosso-avviso": {
+        "role": "status",
+        "displayName": "Rosso Avviso",
+        "canonical": "#f87171",
+        "tonalRamp": [
+          "#7f1d1d",
+          "#991b1b",
+          "#b91c1c",
+          "#dc2626",
+          "#ef4444",
+          "#f87171",
+          "#fca5a5",
+          "#fecaca"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Un solo titolo per pagina, nell'hero; parola chiave in Arancio Brace."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titoli di sezione."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Titoli di card, passi e voci."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Testo corrente; 16px sotto 760px."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Introduzioni in Grigio Cenere, max 620px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Intestazioni del footer, etichette dei dati, unità del conto alla rovescia. Mai sopra un titolo."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sospensione-pannello",
+        "value": "0 40px 100px -40px rgba(0, 0, 0, .9)",
+        "purpose": "Solo il pannello workflow dell'hero."
+      },
+      {
+        "name": "riflesso-codice",
+        "value": "inset 0 1px 0 rgba(255, 255, 255, .04)",
+        "purpose": "Bordo superiore dei blocchi di codice."
+      },
+      {
+        "name": "focus-campo",
+        "value": "0 0 0 4px rgba(249, 115, 22, .18)",
+        "purpose": "Campo del modulo attivo, con bordo Arancio Brace."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2, .8, .2, 1)",
+        "purpose": "Curva standard di ogni transizione."
+      },
+      {
+        "name": "dur",
+        "value": "200ms",
+        "purpose": "Cambi di stato: hover, colori, bordi, freccia dei bottoni."
+      },
+      {
+        "name": "reveal",
+        "value": "450ms, 60ms tra un elemento e l'altro",
+        "purpose": "Comparsa delle sezioni allo scorrimento."
+      },
+      {
+        "name": "workflow-step",
+        "value": "400ms, passi a 350ms di distanza",
+        "purpose": "Passi del pannello workflow nell'hero."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animazioni e transizioni disattivate",
+        "purpose": "Con prefers-reduced-motion attivo."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-small",
+        "value": "560px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "container",
+        "value": "1160px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bottone principale",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Azione principale: richiesta di preventivo.",
+      "html": "<button class=\"ds-btn-primary\">Richiedi un preventivo <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: 12px; border: 1px solid transparent; background: var(--accent, #f97316); color: var(--on-accent, #0c0a09); font-family: 'IBM Plex Sans', system-ui, sans-serif; font-weight: 600; font-size: .98rem; cursor: pointer; transition: background-color 200ms cubic-bezier(.2,.8,.2,1), transform 200ms cubic-bezier(.2,.8,.2,1); } .ds-btn-primary svg { transition: transform 200ms cubic-bezier(.2,.8,.2,1); } .ds-btn-primary:hover { background: #fb923c; } .ds-btn-primary:hover svg { transform: translateX(3px); } .ds-btn-primary:active { transform: scale(.98); } .ds-btn-primary:focus-visible { outline: 2px solid #f97316; outline-offset: 3px; }"
+    },
+    {
+      "name": "Bottone ghost",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Azione secondaria accanto al bottone principale.",
+      "html": "<button class=\"ds-btn-ghost\">Scopri i servizi</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 12px; background: transparent; color: var(--text, #fafaf9); border: 1px solid rgba(255,255,255,.16); font-family: 'IBM Plex Sans', system-ui, sans-serif; font-weight: 600; font-size: .98rem; cursor: pointer; transition: border-color 200ms cubic-bezier(.2,.8,.2,1), color 200ms cubic-bezier(.2,.8,.2,1); } .ds-btn-ghost:hover { border-color: #f97316; color: #f97316; } .ds-btn-ghost:active { transform: scale(.98); } .ds-btn-ghost:focus-visible { outline: 2px solid #f97316; outline-offset: 3px; }"
+    },
+    {
+      "name": "Campo del modulo",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo di testo del modulo di contatto, con etichetta sopra.",
+      "html": "<label class=\"ds-field\"><span>Email</span><input type=\"email\" placeholder=\"nome@azienda.it\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #fafaf9; } .ds-field span { font-size: .9rem; font-weight: 600; } .ds-field input { font: inherit; font-size: 1rem; color: #fafaf9; background: #0c0a09; border: 1px solid rgba(255,255,255,.16); border-radius: 12px; min-height: 48px; padding: 12px 14px; transition: border-color 200ms cubic-bezier(.2,.8,.2,1), box-shadow 200ms cubic-bezier(.2,.8,.2,1); } .ds-field input::placeholder { color: #8a837d; } .ds-field input:hover { border-color: rgba(255,255,255,.26); } .ds-field input:focus { outline: none; border-color: #f97316; box-shadow: 0 0 0 4px rgba(249,115,22,.18); }"
+    },
+    {
+      "name": "Navigazione",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Link principali in una pillola Pietra Scura; il link attivo ha fondo Pietra Media.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"is-active\">Home</a><a href=\"#\">Chi sono</a><a href=\"#\">Servizi</a><a href=\"#\">Contatti</a></nav>",
+      "css": ".ds-nav { display: inline-flex; gap: 2px; padding: 4px; background: #1c1917; border: 1px solid rgba(255,255,255,.08); border-radius: 999px; font-family: 'IBM Plex Sans', system-ui, sans-serif; } .ds-nav a { display: flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; color: #a8a29e; font-size: .94rem; font-weight: 500; text-decoration: none; transition: color 200ms cubic-bezier(.2,.8,.2,1), background-color 200ms cubic-bezier(.2,.8,.2,1); } .ds-nav a:hover { color: #fafaf9; } .ds-nav a.is-active { color: #fafaf9; background: #262321; } .ds-nav a:focus-visible { outline: 2px solid #f97316; outline-offset: 3px; }"
+    },
+    {
+      "name": "Chip competenza",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Etichetta monospace a pillola per strumenti e competenze.",
+      "html": "<span class=\"ds-chip\">n8n</span>",
+      "css": ".ds-chip { display: inline-block; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .88rem; padding: 10px 16px; border-radius: 999px; background: #1c1917; color: #fafaf9; border: 1px solid rgba(255,255,255,.16); transition: border-color 200ms cubic-bezier(.2,.8,.2,1), color 200ms cubic-bezier(.2,.8,.2,1); } .ds-chip:hover { border-color: #f97316; color: #f97316; }"
+    },
+    {
+      "name": "Card servizio",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Card in Pietra Scura con titolo mono, descrizione e link con freccia.",
+      "html": "<article class=\"ds-card\"><h3>Automazioni n8n</h3><p>Collego gli strumenti che usi già e li faccio lavorare da soli.</p><a href=\"#\"><span>Scopri di più</span><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a></article>",
+      "css": ".ds-card { max-width: 360px; background: #1c1917; border: 1px solid rgba(255,255,255,.08); border-radius: 20px; padding: 32px; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #fafaf9; line-height: 1.65; transition: border-color 200ms cubic-bezier(.2,.8,.2,1); } .ds-card:hover { border-color: rgba(249,115,22,.35); } .ds-card h3 { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 1.15rem; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 .6em; } .ds-card p { color: #a8a29e; margin: 0 0 1em; } .ds-card a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #f97316; font-weight: 600; text-decoration: none; } .ds-card a svg { transition: transform 200ms cubic-bezier(.2,.8,.2,1); } .ds-card a:hover span { text-decoration: underline; text-underline-offset: 4px; } .ds-card a:hover svg { transform: translateX(3px); }"
+    },
+    {
+      "name": "Sequenza del processo",
+      "kind": "custom",
+      "refersTo": "process",
+      "description": "Passi ordinati uniti da un binario, parenti del pannello workflow; l'ultimo nodo è pieno.",
+      "html": "<ol class=\"ds-process\"><li><h3>Analisi</h3><p>Capiamo dove perdi tempo.</p></li><li><h3>Proposta</h3><p>Tempi e costi chiari.</p></li><li><h3>Consegna</h3><p>Online e supportato.</p></li></ol>",
+      "css": ".ds-process { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; max-width: 640px; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #fafaf9; } .ds-process li { position: relative; padding-top: 44px; } .ds-process li::before { content: ''; position: absolute; top: 0; left: 0; z-index: 1; width: 16px; height: 16px; border-radius: 50%; border: 2px solid #f97316; background: #0c0a09; box-sizing: border-box; } .ds-process li::after { content: ''; position: absolute; top: 7px; left: 24px; right: -24px; height: 2px; background: linear-gradient(90deg, rgba(249,115,22,.7), rgba(249,115,22,.15)); } .ds-process li:last-child::before { background: #f97316; } .ds-process li:last-child::after { display: none; } .ds-process h3 { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 1.15rem; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 .5em; } .ds-process p { color: #a8a29e; margin: 0; font-size: .95rem; line-height: 1.65; }"
+    },
+    {
+      "name": "Pannello workflow",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Finestra finta con passi di automazione collegati: illustrazione del servizio, non lavoro consegnato.",
+      "html": "<div class=\"ds-wf\"><div class=\"ds-wf-bar\"><i></i><i></i><i></i><span>workflow/nuovo-lead.json</span></div><div class=\"ds-wf-body\"><div class=\"ds-wf-node\"><b>1</b>Nuovo contatto dal sito<em>✓</em></div><div class=\"ds-wf-line\"></div><div class=\"ds-wf-node\"><b>2</b>Salvato nel CRM<em>✓</em></div></div><div class=\"ds-wf-foot\">Workflow completato · zero lavoro manuale</div></div>",
+      "css": ".ds-wf { max-width: 380px; background: #1c1917; border: 1px solid rgba(255,255,255,.16); border-radius: 20px; overflow: hidden; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .84rem; color: #fafaf9; box-shadow: 0 40px 100px -40px rgba(0,0,0,.9); } .ds-wf-bar { display: flex; align-items: center; gap: 7px; padding: 14px 18px; background: #262321; border-bottom: 1px solid rgba(255,255,255,.08); color: #a8a29e; } .ds-wf-bar i { width: 11px; height: 11px; border-radius: 50%; background: #44403c; } .ds-wf-bar span { margin-left: 8px; } .ds-wf-body { padding: 20px; display: flex; flex-direction: column; gap: 4px; } .ds-wf-node { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid rgba(255,255,255,.08); border-radius: 12px; background: #110f0e; } .ds-wf-node b { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; background: rgba(249,115,22,.12); color: #f97316; } .ds-wf-node em { margin-left: auto; font-style: normal; color: #22c55e; } .ds-wf-line { width: 2px; height: 14px; margin-left: 30px; background: linear-gradient(#f97316, transparent); opacity: .5; } .ds-wf-foot { border-top: 1px solid rgba(255,255,255,.08); padding: 14px 20px; color: #22c55e; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "L'officina accesa",
+    "overview": "SitePloy è un laboratorio nel buio con la fiamma accesa: si vede chi lavora e cosa sta costruendo. Il fondo è un nero caldo, con una punta di marrone e mai di blu, e una sola luce arancione indica dove guardare e cosa fare. I titoli in monospace e i finti workflow e blocchi di codice mostrano il lavoro in corso: sono strumenti sul banco, non decorazione da sviluppatori.\n\nLa densità è media e ordinata. Le sezioni sono ampie, i contenuti stanno in card scure dai bordi sottili disposte in griglie bento, e i pannelli tecnici sono illustrazioni di ciò che verrà consegnato. La luce è la firma del sistema, ma compare solo in pochi punti scelti. Tutto il resto è piatto e tonale.\n\nIl sistema deve restare leggibile per una PMI. Il tono tecnico dà credibilità solo finché non esclude chi non è tecnico. Non deve mai sembrare un template SaaS né un ambiente tecnico ostile.",
+    "keyCharacteristics": [
+      "Fondo quasi nero e caldo, superfici in pietra scura, un solo accento arancione.",
+      "Titoli, etichette e numeri in JetBrains Mono; testo corrente in IBM Plex Sans.",
+      "Card con bordi sottili, angoli morbidi, griglie bento.",
+      "Pannelli tecnici (workflow, codice) come illustrazioni del servizio.",
+      "Luce rara: shader nell'hero, bagliore delle card al passaggio del mouse, banda finale.",
+      "Movimento breve e rapido, sempre disattivato con riduzione del movimento attiva."
+    ],
+    "rules": [
+      {
+        "name": "The Una Brace Rule",
+        "body": "L'arancione è l'unico colore d'accento. Nessun secondo colore di brand: verde e rosso servono solo a comunicare uno stato.",
+        "section": "colors"
+      },
+      {
+        "name": "The Calore Rule",
+        "body": "Ogni neutro resta nella famiglia della pietra calda. Un grigio freddo o un navy rompe l'officina.",
+        "section": "colors"
+      },
+      {
+        "name": "The Titolo-Basta Rule",
+        "body": "Nessuna etichetta, occhiello o badge sopra i titoli: il titolo regge la sezione da solo.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono-Parla-Per-Primo Rule",
+        "body": "Il monospace serve per titoli, etichette, numeri, chip e pannelli tecnici. Paragrafi e campi del modulo restano sempre in Plex Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Numeri-Allineati Rule",
+        "body": "I numeri che cambiano, come il conto alla rovescia, usano cifre a larghezza fissa.",
+        "section": "typography"
+      },
+      {
+        "name": "The Luce-Rara Rule",
+        "body": "La luce è la firma, quindi deve restare rara. Compare solo in tre punti: lo shader animato dell'hero (Home e pagina di lancio), il bagliore che segue il mouse sulle card (assente su touch) e la luce arancione della banda finale. Un nuovo elemento non riceve glow per abitudine.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Piatto-a-Riposo Rule",
+        "body": "A riposo le superfici sono piatte. Il passaggio del mouse cambia il bordo o il colore, non solleva l'elemento.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do usa Arancio Brace (#f97316) come unico accento, per azioni, evidenziazioni e nodi del processo.",
+      "Do costruisci la profondità con gli strati Nero Carbone → Pietra Scura → Pietra Media e con bordi trasparenti all'8% o al 16%.",
+      "Do usa JetBrains Mono per titoli ed etichette e IBM Plex Sans per tutto il testo da leggere.",
+      "Do accompagna ogni elemento tecnico con testo chiaro, rivolto a chi gestisce un'impresa.",
+      "Do mantieni le transizioni a 200ms con la curva `cubic-bezier(.2, .8, .2, 1)`, e le comparse a 450ms con 60ms di ritardo tra un elemento e l'altro. Ogni movimento si spegne con la riduzione del movimento attiva.",
+      "Do garantisci aree toccabili di almeno 44px e il focus da tastiera arancione visibile ovunque."
+    ],
+    "donts": [
+      "Don't aggiungere un secondo colore di brand, gradienti viola o blu, o neutri freddi: il risultato sembrerebbe un template SaaS.",
+      "Don't dare glow, shader o bagliore a nuovi elementi per abitudine: la luce resta nei tre punti stabiliti.",
+      "Don't riempire le pagine di card tutte uguali con icona, titolo e testo: usa colonne dei valori, la sequenza del processo o pannelli che mostrano il lavoro.",
+      "Don't rendere il sito tecnico al punto da escludere una PMI: niente blocchi di codice senza spiegazione e niente gergo nei titoli.",
+      "Don't presentare un pannello workflow o un blocco di codice come lavoro reale per un cliente.",
+      "Don't usare ombre per sollevare le card all'hover: cambia bordo o colore.",
+      "Don't mettere etichette, occhielli o badge sopra i titoli, né numeri decorativi (01, 02…) sui passi.",
+      "Don't usare caratteri o emoji al posto delle icone: frecce, più e meno sono SVG disegnati con lo stesso tratto."
+    ]
+  }
+}

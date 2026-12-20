@@ -5,3 +5,4 @@ server/config.php
 .env*
 node_modules/
 .vercel/
+.backup-*/

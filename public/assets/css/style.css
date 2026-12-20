@@ -18,7 +18,6 @@
   --accent-strong: #ea580c;
   --accent-soft: rgba(249, 115, 22, .12);
   --on-accent: #0c0a09;
-  --accent-2: #ef4444;
   --success: #22c55e;
   --danger: #f87171;
   --grad: linear-gradient(135deg, #fb923c, var(--accent-strong));
@@ -68,12 +67,6 @@ p { margin: 0 0 1em; }
 .container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
 .section { padding: var(--space-section) 0; }
 .section-alt { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.kicker {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-family: var(--mono); font-size: .78rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--accent); margin-bottom: 16px;
-}
-.kicker::before { content: ""; width: 18px; height: 2px; border-radius: 2px; background: var(--accent); }
 .section-head { max-width: 680px; margin-bottom: 48px; }
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 620px; }
 
@@ -146,11 +139,6 @@ p { margin: 0 0 1em; }
   background: radial-gradient(circle, rgba(249, 115, 22, .16), transparent 65%); pointer-events: none;
 }
 .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
-.badge {
-  display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: .78rem;
-  color: var(--muted); border: 1px solid var(--border-strong); background: rgba(28, 25, 23, .7);
-  padding: 7px 14px; border-radius: 999px; margin-bottom: 26px;
-}
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 4px rgba(34, 197, 94, .18); flex-shrink: 0; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 
@@ -181,26 +169,45 @@ p { margin: 0 0 1em; }
 /* ---------- Griglie bento e card ---------- */
 .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
-/* 4 elementi in una griglia bento 3 colonne: larghe la prima e l'ultima */
-.grid-4 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
-.grid-4 > :nth-child(4n + 1), .grid-4 > :nth-child(4n) { grid-column: span 2; }
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 32px; transition: border-color var(--dur) var(--ease);
 }
 .card:hover { border-color: rgba(249, 115, 22, .35); }
-.card-icon { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(249, 115, 22, .25); margin-bottom: 24px; }
-.card-icon svg { width: 24px; height: 24px; }
 .card p { color: var(--muted); }
 .card > p:last-child { margin-bottom: 0; }
-.link-arrow { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 600; font-size: .95rem; }
-.link-arrow:hover { text-decoration: underline; text-underline-offset: 4px; }
+/* nelle card affiancate il link resta allineato in basso anche con testi di lunghezza diversa */
+.grid-2 > .card { display: flex; flex-direction: column; align-items: flex-start; }
+.grid-2 > .card > .link-arrow { margin-top: auto; }
+.link-arrow { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--accent); font-weight: 600; font-size: .95rem; }
+.link-arrow svg { flex-shrink: 0; transition: transform var(--dur) var(--ease); }
+.link-arrow:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.link-arrow:hover svg { transform: translateX(3px); }
 
-.step { position: relative; padding: 28px 30px; }
-.step-num {
-  font-family: var(--mono); font-size: 2.6rem; font-weight: 700; line-height: 1; letter-spacing: -0.05em;
-  color: transparent; -webkit-text-stroke: 1px rgba(249, 115, 22, .7); margin-bottom: 22px; display: block;
+/* ---------- Processo: passi collegati come i nodi del workflow ----------
+   L'ordine lo danno la lista ordinata e il binario che unisce i nodi, non numeri decorativi.
+   L'ultimo nodo è pieno: il lavoro arriva a destinazione. */
+.process { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.process-step { position: relative; padding-top: 44px; }
+.process-step::before {
+  content: ""; position: absolute; top: 0; left: 0; z-index: 1;
+  width: 16px; height: 16px; border-radius: 50%;
+  border: 2px solid var(--accent); background: var(--bg);
 }
+.process-step::after {
+  content: ""; position: absolute; top: 7px; left: 24px; right: -24px; height: 2px;
+  background: linear-gradient(90deg, rgba(249, 115, 22, .7), rgba(249, 115, 22, .15));
+}
+.process-step:last-child::before { background: var(--accent); }
+.process-step:last-child::after { display: none; }
+.process-step h3 { margin-bottom: .5em; }
+.process-step p { color: var(--muted); margin: 0; max-width: 32ch; }
+
+/* ---------- Valori: colonne semplici, senza card ---------- */
+.values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.value { border-top: 1px solid var(--border-strong); padding-top: 24px; }
+.value h3 { margin-bottom: .5em; }
+.value p { color: var(--muted); margin: 0; }
 
 .check-list { list-style: none; padding: 0; margin: 22px 0 0; }
 .check-list li { position: relative; padding-left: 32px; margin-bottom: 12px; color: var(--text); }
@@ -231,21 +238,16 @@ p { margin: 0 0 1em; }
 
 /* ---------- Chi sono ---------- */
 .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
-.photo {
-  aspect-ratio: 4/5; border-radius: var(--radius); border: 1px solid var(--border-strong); overflow: hidden;
-  background:
-    radial-gradient(circle at 30% 20%, rgba(249, 115, 22, .22), transparent 60%),
-    linear-gradient(160deg, var(--surface-2), var(--bg-soft));
-  display: grid; place-items: center; position: relative;
-}
-.photo img { width: 100%; height: 100%; object-fit: cover; }
-.photo .initial { font-family: var(--mono); font-size: 7rem; font-weight: 700; }
-.photo-meta {
-  margin-top: var(--gap); display: flex; flex-direction: column; gap: 12px; font-size: .95rem;
-  padding: 20px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-}
 .meta-row { display: flex; align-items: center; gap: 12px; color: var(--muted); }
 .meta-row svg { width: 18px; height: 18px; color: var(--accent); flex-shrink: 0; }
+/* Chi sono: in alto cosa faccio, a destra il pannello dei servizi (niente foto) */
+.about-meta { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 24px; font-size: .95rem; }
+.about-services { list-style: none; margin: 0; gap: 10px; }
+.about-services .wf-node { align-items: flex-start; padding: 14px; }
+.about-services strong { display: block; font-weight: 600; font-size: .95rem; letter-spacing: -0.02em; color: var(--text); margin-bottom: 2px; }
+.about-services .svc-text { display: block; font-family: var(--font); font-size: .92rem; line-height: 1.5; color: var(--muted); }
+.about-panel-foot { margin: 0; border-top: 1px solid var(--border); padding: 14px 20px; font-family: var(--font); font-size: .92rem; color: var(--muted); }
+.about-story p:last-child { margin-bottom: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip {
   font-family: var(--mono); font-size: .88rem; padding: 10px 16px; border-radius: 999px;
@@ -267,7 +269,7 @@ p { margin: 0 0 1em; }
   padding: 24px; font-family: var(--mono); font-size: .85rem; color: var(--muted); overflow-x: auto; line-height: 1.85;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04);
 }
-.code-card .k { color: #fb7185; } .code-card .s { color: #4ade80; } .code-card .c { color: #78716c; } .code-card .f { color: var(--accent); }
+.code-card .k { color: #fb7185; } .code-card .s { color: #4ade80; } .code-card .c { color: #8a837d; } .code-card .f { color: var(--accent); }
 .faq details {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm);
   margin-bottom: 10px; transition: border-color var(--dur) var(--ease);
@@ -279,10 +281,12 @@ p { margin: 0 0 1em; }
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after {
-  content: "+"; font-family: var(--mono); color: var(--accent); font-size: 1.2rem; line-height: 1;
-  width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; background: var(--accent-soft); flex-shrink: 0;
+  content: ""; width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f97316' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/14px no-repeat;
 }
-.faq details[open] summary::after { content: "−"; }
+.faq details[open] summary::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f97316' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E");
+}
 .faq details p { margin: 0; padding: 0 24px 22px; color: var(--muted); }
 
 /* ---------- Contatti ---------- */
@@ -304,7 +308,7 @@ p { margin: 0 0 1em; }
   border-radius: var(--radius-sm); min-height: 48px; padding: 12px 14px; width: 100%;
   transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
 }
-.field input::placeholder, .field textarea::placeholder { color: #78716c; }
+.field input::placeholder, .field textarea::placeholder { color: #8a837d; }
 .field textarea { min-height: 160px; resize: vertical; }
 .field select { appearance: none; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8a29e' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; background-size: 18px; padding-right: 40px; }
 .field input:hover, .field select:hover, .field textarea:hover { border-color: rgba(255, 255, 255, .26); }
@@ -338,19 +342,27 @@ p { margin: 0 0 1em; }
 /* ---------- Comparsa a cascata ---------- */
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .45s var(--ease), transform .45s var(--ease); }
 .reveal.in { opacity: 1; transform: none; }
-:is(.grid-2, .grid-3, .grid-4) > .reveal:nth-child(2) { transition-delay: 60ms; }
-:is(.grid-2, .grid-3, .grid-4) > .reveal:nth-child(3) { transition-delay: 120ms; }
-:is(.grid-2, .grid-3, .grid-4) > .reveal:nth-child(4) { transition-delay: 180ms; }
+:is(.grid-2, .grid-3, .process, .values) > .reveal:nth-child(2) { transition-delay: 60ms; }
+:is(.grid-2, .grid-3, .process, .values) > .reveal:nth-child(3) { transition-delay: 120ms; }
+:is(.grid-2, .grid-3, .process, .values) > .reveal:nth-child(4) { transition-delay: 180ms; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   :root { --space-section: 88px; }
   .hero-grid, .about-grid, .contact-grid, .service-block { grid-template-columns: 1fr; }
-  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
-  .grid-4 > :nth-child(4n + 1), .grid-4 > :nth-child(4n) { grid-column: auto; }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  /* il binario diventa verticale: i passi si leggono dall'alto in basso */
+  .process { grid-template-columns: 1fr; gap: 0; max-width: 560px; }
+  .process-step { padding: 0 0 36px 44px; }
+  .process-step:last-child { padding-bottom: 0; }
+  .process-step::before { top: 4px; }
+  .process-step::after {
+    top: 28px; bottom: 4px; left: 7px; right: auto; width: 2px; height: auto;
+    background: linear-gradient(180deg, rgba(249, 115, 22, .7), rgba(249, 115, 22, .15));
+  }
+  .process-step p { max-width: none; }
   .service-block { padding: 36px; gap: 36px; }
   .about-grid { gap: 40px; }
-  .about-grid .photo { max-width: 360px; }
 }
 @media (max-width: 760px) {
   :root { --space-section: 72px; }
@@ -365,7 +377,8 @@ p { margin: 0 0 1em; }
   .nav-links.open { display: flex; }
   .nav-links a { min-height: 48px; border-radius: var(--radius-sm); }
   .nav-actions .btn { display: none; }
-  .grid-2, .grid-3, .grid-4, .form-row { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .values, .form-row { grid-template-columns: 1fr; }
+  .values { gap: 28px; }
   .form-row { gap: 0; }
   .cta-band { padding: 48px 24px; border-radius: var(--radius); }
   .card { padding: 26px; }

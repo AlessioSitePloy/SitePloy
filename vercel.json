@@ -5,9 +5,9 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/((?!lancio|assets/|favicon\\.ico|robots\\.txt|sitemap\\.xml).*)",
-      "destination": "/lancio",
-      "permanent": false
+      "source": "/launch",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [

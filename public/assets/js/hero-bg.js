@@ -1,8 +1,8 @@
 /* ============ Sfondo animato dell'hero (gradiente "vivo" in WebGL) ============
    Versione JavaScript del componente Velaris.
    Si attiva su qualsiasi <canvas data-velaris> e legge i colori da:
-     data-bg="#0b0f17"
-     data-colors="#9a3412,#b91c1c,#f97316,#0b0f17"   (4 colori)
+     data-bg="#0c0a09"
+     data-colors="#7c2d12,#c2410c,#f97316,#0c0a09"   (4 colori)
      data-speed="1.2"  data-grain="0.25"
    Si mette in pausa quando non è visibile e resta fermo se l'utente
    ha chiesto di ridurre le animazioni nel sistema operativo.
@@ -121,8 +121,8 @@ void main() {
 
     // Valori fissi: si impostano una volta sola
     const d = canvas.dataset;
-    const colors = (d.colors || "#9a3412,#b91c1c,#f97316,#0b0f17").split(",").slice(0, 4);
-    gl.uniform3f(loc("u_bg"), ...hexToRgb(d.bg || "#0b0f17"));
+    const colors = (d.colors || "#7c2d12,#c2410c,#f97316,#0c0a09").split(",").slice(0, 4);
+    gl.uniform3f(loc("u_bg"), ...hexToRgb(d.bg || "#0c0a09"));
     gl.uniform3fv(loc("u_colors"), new Float32Array(colors.flatMap(hexToRgb)));
     gl.uniform1f(loc("u_grain"), parseFloat(d.grain || "0.25"));
     const speed = parseFloat(d.speed || "1.2");

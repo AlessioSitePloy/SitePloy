@@ -7,7 +7,7 @@ Sito in HTML, CSS e JavaScript (italiano/inglese) pubblicato su **Hostinger**, c
 ```
 siteploy/
 ├── public/                    ← il sito: va dentro public_html
-│   ├── index.html · chi-sono.html · servizi.html · contatti.html · lancio.html
+│   ├── index.html · AboutMe.html · servizi.html · Contact.html · launch.html
 │   ├── .htaccess              HTTPS, URL senza .html, pagina "in arrivo", header di sicurezza (CSP, HSTS, …)
 │   ├── api/
 │   │   ├── contact.php        POST   /api/contact
@@ -34,7 +34,7 @@ siteploy/
 
 | Protezione | Dove |
 |---|---|
-| Captcha invisibile Cloudflare Turnstile | `contatti.html` + verifica in `server/core.php` |
+| Captcha invisibile Cloudflare Turnstile | `Contact.html` + verifica in `server/core.php` |
 | Rate limit: 5 invii/ora per IP sul modulo, 10 token errati/ora sull'admin | tabella `tentativi` |
 | IP mai salvati in chiaro (solo hash HMAC, cancellati dopo 1 giorno) | `server/core.php`, `server/db.php` |
 | Solo richieste da siteploy.com (controllo `Origin`), solo JSON, max 20 KB | `server/core.php` |
@@ -89,7 +89,7 @@ domains/siteploy.com/
 
 ### 4. Captcha Cloudflare Turnstile (gratis)
 1. dash.cloudflare.com → *Turnstile → Add widget*, dominio `siteploy.com`, modalità **Managed** (il widget è impostato su `interaction-only`: invisibile per quasi tutti i visitatori, compare solo per quelli sospetti).
-2. Copia la **Site Key** in `public/contatti.html` al posto di `1x00000000000000000000AA` (è una chiave di test che passa sempre).
+2. Copia la **Site Key** in `public/Contact.html` al posto di `1x00000000000000000000AA` (è una chiave di test che passa sempre).
 3. Copia la **Secret Key** in `turnstile_secret` dentro `config.php`.
 
 ### 5. Email con Resend
@@ -99,7 +99,7 @@ Crea l'account, *Domains → Add domain* `siteploy.com` e aggiungi su Hostinger 
 hPanel → *Sicurezza → SSL*: attiva il certificato gratuito. Il `.htaccess` porta già tutto su HTTPS.
 
 ### 7. Lancio del sito
-Finché c'è la pagina "in arrivo", ogni pagina rimanda a `/lancio`. Al lancio cancella in `public/.htaccess` le due righe sotto il commento *Pagina "in arrivo"*.
+Finché c'è la pagina "in arrivo", ogni pagina rimanda a `/launch`. Al lancio cancella in `public/.htaccess` le due righe sotto il commento *Pagina "in arrivo"*.
 
 ---
 
@@ -134,5 +134,5 @@ La Content-Security-Policy in `public/.htaccess` blocca tutto ciò che non è es
 Quando aggiorni la privacy policy, cambia `PRIVACY_VERSION` in `server/core.php`: viene salvata con ogni consenso.
 
 ## Da completare
-- Foto in `chi-sono.html` (commento `FOTO`) e certificati (commento `CERTIFICATI`).
+- Foto in `AboutMe.html` (commento `FOTO`) e certificati (commento `CERTIFICATI`).
 - Pagine privacy e cookie policy + consenso per Google Analytics.
