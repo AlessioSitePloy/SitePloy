@@ -20,10 +20,8 @@ RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 # --- Blocca i file nascosti (.htaccess, .git, ...) tranne .well-known (certificato SSL) ---
 RewriteRule (^|/)\.(?!well-known/) - [F]
 
-# --- Pagina "in arrivo": tutto il resto rimanda a /launch (302 = temporaneo).
-#     Al lancio del sito cancella queste due righe. ---
-RewriteCond %{REQUEST_URI} !^/(launch|assets/|api/|\.well-known/|favicon\.ico|robots\.txt|sitemap\.xml)
-RewriteRule ^ /launch [R=302,L]
+# --- Sito lanciato: la vecchia pagina "in arrivo" porta alla home ---
+RewriteRule ^launch(\.html)?$ / [R=302,L]
 
 # --- URL puliti: /index.html e /index -> /,  /pagina.html -> /pagina ---
 RewriteCond %{THE_REQUEST} \s/+index(\.html)?[\s?]
