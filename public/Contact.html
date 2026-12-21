@@ -71,52 +71,19 @@
           </div>
         </aside>
 
-        <form id="contact-form" class="card form reveal" novalidate>
-          <div class="form-row">
-            <div class="field">
-              <label for="name" data-i18n="form.name">Full name</label>
-              <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
-            </div>
-            <div class="field">
-              <label for="email" data-i18n="form.email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="company" data-i18n="form.company">Company (optional)</label>
-              <input id="company" name="company" type="text" autocomplete="organization" maxlength="150">
-            </div>
-            <div class="field">
-              <label for="service" data-i18n="form.service">What do you need?</label>
-              <select id="service" name="service" required>
-                <option value="" data-i18n="form.service.choose">Choose an option</option>
-                <option value="automazione" data-i18n="form.service.automation">n8n automation</option>
-                <option value="sito" data-i18n="form.service.website">Website</option>
-                <option value="webapp" data-i18n="form.service.webapp">Web app</option>
-                <option value="altro" data-i18n="form.service.other">Other</option>
-              </select>
-            </div>
-          </div>
-          <div class="field">
-            <label for="message" data-i18n="form.message">Tell me about your project</label>
-            <textarea id="message" name="message" maxlength="5000" required data-i18n-placeholder="What would you like to build? Which tools do you use today?" placeholder="What would you like to build? Which tools do you use today?"></textarea>
-          </div>
-          <!-- campo trappola anti-spam: invisibile agli utenti, i bot lo compilano -->
-          <div class="hp" aria-hidden="true">
-            <label for="website">Website</label>
-            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <label class="consent">
-            <input type="checkbox" name="consent" required>
-            <span data-i18n="form.consent">I agree to the processing of my data so I can be contacted.</span>
-          </label>
-          <!-- Captcha Cloudflare Turnstile: sostituisci data-sitekey con la tua Site Key (vedi README).
-               interaction-only: il widget resta nascosto e compare solo se Cloudflare chiede un controllo extra -->
-          <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="dark" data-appearance="interaction-only"></div>
-          <button type="submit" class="btn btn-primary"><span data-i18n="form.submit">Send request</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <div class="form-status" role="status" aria-live="polite"></div>
-        </form>
+        <!-- Il modulo di contatto è in pausa finché il backend PHP non è online (copia in .backup-contatti-2026-12-21).
+             Per ora le richieste arrivano via email. -->
+        <div class="card email-card reveal">
+          <h2 data-i18n="contact.mailTitle">Write to me by email.</h2>
+          <p class="muted" data-i18n="contact.mailText">Tell me in a few lines what you need: I'll reply with a proposal that includes times and costs.</p>
+          <ul class="email-tips">
+            <li data-i18n="contact.tip1">Which service you're interested in: automation, website or web app</li>
+            <li data-i18n="contact.tip2">Which tools you use today (email, CRM, spreadsheets…)</li>
+            <li data-i18n="contact.tip3">By when you'd like it ready</li>
+          </ul>
+          <a href="mailto:alessio@siteploy.com?subject=Preventivo%20SitePloy" class="btn btn-primary"><span data-i18n="contact.mailCta">Write to alessio@siteploy.com</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p class="email-plain"><span data-i18n="contact.mailPlain">Or copy the address:</span> <strong>alessio@siteploy.com</strong></p>
+        </div>
       </div>
     </section>
   </main>
@@ -156,6 +123,5 @@
 
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/main.js"></script>
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>

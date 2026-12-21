@@ -299,6 +299,12 @@ p { margin: 0 0 1em; }
 .info-item small { display: block; color: var(--muted); font-family: var(--mono); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 2px; }
 .info-item a { color: var(--accent); font-weight: 600; word-break: break-all; }
 .info-item a:hover { text-decoration: underline; text-underline-offset: 4px; }
+/* Contatti via email (modulo in pausa) */
+.email-card h2 { margin-bottom: .4em; }
+.email-tips { margin: 0 0 28px; padding-left: 20px; color: var(--muted); display: grid; gap: 6px; }
+.email-tips li::marker { color: var(--accent); }
+.email-plain { margin: 18px 0 0; color: var(--muted); font-size: .95rem; }
+.email-plain strong { color: var(--text); font-weight: 600; user-select: all; word-break: break-all; }
 .form { padding: 36px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
